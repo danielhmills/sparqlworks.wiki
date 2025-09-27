@@ -62,7 +62,7 @@ SPARQLWorks™ is licensed under the Apache License, Version 2.0. See [LICENSE](
 
 ## 🤝 Contributing
 
-SPARQLWorks is developed by [OpenLink Software](https://www.openlinksw.com/) as part of their commitment to advancing Semantic Web technologies.
+SPARQLWorks is developed by [OpenLink Software](https://www.openlinksw.com/) and Daniel Heward-Mills, as part of their commitment to advancing Semantic Web technologies.
 
 ---
 
